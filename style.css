@@ -173,7 +173,7 @@ section.card h2,
 .hamburger {
     display: block;
   }
-.nav-links {
+.nav-link {
     display: none;
     flex-direction: column;
     width: 100%;
@@ -181,7 +181,7 @@ section.card h2,
     padding-top: 12px;
     gap: 10px;
   }
-.nav-links.aktif {
+.nav-link.aktif {
     display: flex;
   }
 }
@@ -197,7 +197,7 @@ footer {
     border: 3px solid #111111;
     border-radius: 12px;
     box-shadow: 7px 7px 0px #f59e0b;
-    padding: 200px;
+    padding: 20px;
     text-align: center;
     font-weight: 800;
 }
