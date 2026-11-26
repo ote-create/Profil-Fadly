@@ -166,7 +166,7 @@ section.card h2,
 .card .card p {
   margin-bottom: 0;
 }
-@media (max-width: 600px) {
+@media (max-width: 768px) {
   .navbar {
     flex-wrap: wrap;
   }
