@@ -1,0 +1,212 @@
+* {
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    background-color: #fdfbf7;
+    color: #111111;
+    font-family: 'segoe UI', sans-serif;
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 20px;
+    line-height: 1.6;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f59e0b;
+    border: 3px solid #111111;
+    border-radius: 10px;
+    box-shadow: 5px 5px 0px #111111;
+    padding: 12px 18px;
+    margin-bottom: 28px;
+    top: 12px;
+    z-index: 100;
+}
+.navbar-brand {
+    font-weight: 900;
+    font-size: 20px;
+    letter-spacing: 0.5px;
+}
+.nav-links {
+    list-style: none;
+  display: flex;
+  gap: 15px;
+  margin: 0;
+  padding: 0;
+}
+.nav-links a {
+  color: #111111;
+  text-decoration: none;
+  font-weight: 800;
+  font-size: 14px;
+}
+.nav-links a:hover {
+  text-decoration: underline;
+  text-decoration-thickness: 3px;
+}
+.hamburger {
+  display: none;
+  background-color: #FFFFFF;
+  color: #111111;
+  border: 2px solid #111111;
+  border-radius: 6px;
+  box-shadow: 3px 3px 0px #111111;
+  font-size: 20px;
+  font-weight: bold;
+  padding: 2px 8px;
+  cursor: pointer;
+}
+.hamburger:active {
+  box-shadow: 0px 0px 0px #111111;
+  transform: translate(3px, 3px);
+}
+header {
+  background-color: #FFFFFF;
+  border: 3px solid #111111;
+  border-radius: 12px;
+  box-shadow: 7px 7px 0px #111111;
+  padding: 35px 25px;
+  text-align: center;
+  margin-bottom: 32px;
+}
+header img {
+  width: 150px;
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #111111;
+  box-shadow: 4px 4px 0px #111111;
+  margin: 0 auto 20px auto;
+  display: block;
+}
+.teks {
+  display: block;
+  font-size: 26px;
+  font-weight: 900;
+  margin-bottom: 14px;
+}
+.btn-ayo {
+  display: inline-block;
+  background-color: #F59E0B;
+  color: #111111;
+  text-decoration: none;
+  font-weight: 900;
+  font-size: 16px;
+  padding: 12px 24px;
+  border: 3px solid #111111;
+  border-radius: 8px;
+  box-shadow: 5px 5px 0px #111111;
+  margin: 10px 0 16px 0;
+  transition: 0.1s;
+}
+.btn-ayo:hover {
+  background-color: #FBBF24;
+  transform: translate(-2px, -2px);
+  box-shadow: 7px 7px 0px #111111;
+}
+.btn-ayo:active {
+  box-shadow: 0px 0px 0px #111111;
+  transform: translate(5px, 5px);
+}
+.kecil {
+  font-size: 13px;
+  font-weight: 700;
+  opacity: 0.85;
+  margin-bottom: 0;
+}
+section.card {
+  background-color: #FFFFFF;
+  border: 3px solid #111111;
+  border-radius: 12px;
+  box-shadow: 7px 7px 0px #111111;
+  padding: 25px 22px;
+  margin-bottom: 32px;
+  scroll-margin-top: 90px;
+}
+section.card h2,
+.sub-judul {
+  display: inline-block;
+  background-color: #F59E0B;
+  border: 2px solid #111111;
+  box-shadow: 3px 3px 0px #111111;
+  padding: 4px 14px;
+  border-radius: 6px;
+  font-size: 20px;
+  font-weight: 900;
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+.card .card {
+  background-color: #FDFBF7;
+  border: 2.5px solid #111111;
+  border-radius: 10px;
+  box-shadow: 4px 4px 0px #111111;
+  padding: 18px;
+  margin-bottom: 16px;
+  transition: 0.2s;
+}
+.card .card:last-child {
+  margin-bottom: 0;
+}
+.card .card:hover {
+  transform: translate(-3px, -3px);
+  box-shadow: 7px 7px 0px #111111;
+  background-color: #fef3c7;
+}
+.card .card h3 {
+  margin-top: 0;
+  margin-bottom: 8px;
+  font-size: 18px;
+  font-weight: 800;
+}
+.card .card p {
+  margin-bottom: 0;
+}
+@media (max-width: 600px) {
+  .navbar {
+    flex-wrap: wrap;
+  }
+.hamburger {
+    display: block;
+  }
+.nav-links {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    margin-top: 14px;
+    padding-top: 12px;
+    gap: 10px;
+  }
+.nav-links.aktif {
+    display: flex;
+  }
+}
+#error {
+    color: #ff0a00;
+}
+footer {
+    display: block;
+    min-height: auto;
+    height: auto;
+    background-color: #111111;
+    color: #FDFBF7;
+    border: 3px solid #111111;
+    border-radius: 12px;
+    box-shadow: 7px 7px 0px #f59e0b;
+    padding: 200px;
+    text-align: center;
+    font-weight: 800;
+}
+footer p {
+    margin: 0;
+}
+.footer-sub {
+  font-size: 13px;
+  font-weight: 600;
+  color: #FBBF24;
+  margin-top: 6px;
+}
