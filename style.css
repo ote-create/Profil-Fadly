@@ -228,15 +228,9 @@ footer p {
   box-shadow: 4px 4px 0px #111111;
   transition: 0.1s;
 }
-.btn-sosmed.ig {
-    background-color: #F472B6;
-}
-.btn-sosmed.tt {
-    background-color: #38BDF8;
-}
-.btn-sosmed.em {
-    background-color: #FBBF24;
-}
+.btn-sosmed.ig { background-color: #F472B6; }
+.btn-sosmed.tt { background-color: #38BDF8; }
+.btn-sosmed.em { background-color: #FBBF24; }
 .btn-sosmed:hover {
   transform: translate(-2px, -2px);
   box-shadow: 6px 6px 0px #111111;
@@ -244,4 +238,4 @@ footer p {
 .btn-sosmed:active {
   box-shadow: 0px 0px 0px #111111;
   transform: translate(4px, 4px);
-}
+    }
